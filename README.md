@@ -101,3 +101,15 @@ To extend it run sudo lvextend -L +1G -r /dev/vg_data/lv_app and then run df -h 
 ![Data](./images/data.png)  
 
 Up next is package management with DNF  
+Start by running dnf search nginx to search for nginx:  
+![Nginx](./images/nginx.png)    
+Then do dnf info nginx to gather the current version of Nginx:  
+![Info](./images/info.png)  
+And de-install and reinstall and check history by running dnf history to see the history of it. 
+Then run sudo dnf history undo id based off the id list from running history and run it.    
+Then run dnf repolist to get a idea of the repos within the system. 
+Next run sudo provides /usr/bin/dig to see which packages are owning specific files.    
+Next run sudo dnf install -y epel-release to install extra packages for enterprise versions of Linux.   
+Check for updates with dnf check-update and clean with sudo dnf clean all.  
+
+Up next is firewalld management with some automation behind it. 
